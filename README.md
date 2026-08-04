@@ -31,8 +31,8 @@ The pipeline orchestrates a seamless three-stage workflow across specialized AI 
 * A GitHub Personal Access Token (PAT) with repository read/write permissions.
 
 ### Active Pipeline Inputs
-* `github_repo_url`: The URL of the repository (e.g., `https://github.com/username/my-project`).
-* `branch_name`: The target base branch (e.g., `main`).
+* `github_repo_url`: https://github.com/preyasqa/GitDev.git
+* `branch_name`: main
 
 ---
 
