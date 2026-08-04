@@ -13,3 +13,31 @@ Developers Assistant is an automated DevOps pipeline hosted on the **EliteA Plat
 
 ## ⚙️ How It Works
 The pipeline orchestrates a seamless three-stage workflow across specialized AI agents:
+
+[Target Repo] ──> [Github Reader] ──> [Readme Creator] ──> [Merge Request Creator] ──> [Target PR]
+
+
+
+1. **Github Reader:** Reads and logs the workspace structure.
+2. **Readme Creator:** Compiles a context-aware `README.md` file using the parsed data.
+3. **Merge Request Creator:** Commits the generated Markdown and opens a Pull/Merge Request.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+* A workspace deployed on the **EliteA Platform**.
+* A GitHub Personal Access Token (PAT) with repository read/write permissions.
+
+### Active Pipeline Inputs
+* `github_repo_url`: The URL of the repository (e.g., `https://github.com/username/my-project`).
+* `branch_name`: The target base branch (e.g., `main`).
+
+---
+
+## 🤝 Contributing
+Contributions are welcome! Please open an issue or submit a pull request if you have ideas to optimize the pipeline nodes.
+
+## 📄 License
+This project is licensed under the MIT License.
